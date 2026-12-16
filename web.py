@@ -20,8 +20,13 @@ class HealthHandler(BaseHTTPRequestHandler):
 
 
 port = int(os.environ.get("PORT", "10000"))
-
 server = ThreadingHTTPServer(("0.0.0.0", port), HealthHandler)
+
+server_thread = threading.Thread(
+    target=server.serve_forever,
+    daemon=True
+)
+server_thread.start()
 
 bot = subprocess.Popen([sys.executable, "main.py"])
 
@@ -38,8 +43,10 @@ signal.signal(signal.SIGINT, shutdown)
 print(f"Servidor web iniciado na porta {port}", flush=True)
 
 try:
-    server.serve_forever()
+    return_code = bot.wait()
+    print(f"Bot encerrado com código {return_code}", flush=True)
 finally:
+    server.shutdown()
     server.server_close()
     if bot.poll() is None:
         bot.terminate()
