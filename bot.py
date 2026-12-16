@@ -1202,31 +1202,26 @@ class Bot(BaseBot):
             await self._stop_emote(user.id)
             return
 
-        if text.casefold().startswith("!emote"):
-            await self._handle_emote_command(user, text)
+        if not text.isdigit():
             return
 
-        is_command = text.startswith("!")
-        emote_text = text[1:].strip() if is_command else text
-        if emote_text.startswith("(") and emote_text.endswith(")"):
-            emote_text = emote_text[1:-1].strip()
+        names = sorted(EMOTE_DATA, key=str.casefold)
+        number = int(text)
 
-        target_name = None
-        parts = emote_text.split()
-        if len(parts) > 1 and parts[-1].startswith("@"):
-            target_name = parts.pop()[1:]
-        emote = EMOTES_BY_NAME.get(_normalize(" ".join(parts)))
+        if number < 1 or number > len(names):
+            await self._reply(
+                user.id,
+                f"Choose a number between 1 and {len(names)}."
+            )
+            return
+
+        emote_name = names[number - 1]
+        emote = EMOTES_BY_NAME.get(_normalize(emote_name))
+
         if emote is None:
             return
 
-        target = user
-        if target_name:
-            target = await self._find_user(target_name)
-            if target is None:
-                await self._reply(user.id, f"@{target_name} is not in the room.")
-                return
-
-        await self._start_emote(user, target, emote)
+        await self._start_emote(user, user, emote)
 
     async def _handle_summon_command(self, user: User, command: str) -> None:
         try:
