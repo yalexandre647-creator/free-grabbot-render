@@ -1432,14 +1432,17 @@ class Bot(BaseBot):
         names = sorted(EMOTE_DATA, key=str.casefold)
         pages: list[str] = []
         current_page = ""
-        for name in names:
-            entry = f"({name})"
+
+        for number, name in enumerate(names, start=1):
+            entry = f"{number} - {name}"
             candidate = f"{current_page}\n{entry}" if current_page else entry
+
             if len(candidate) > 180:
                 pages.append(current_page)
                 current_page = entry
             else:
                 current_page = candidate
+
         if current_page:
             pages.append(current_page)
 
