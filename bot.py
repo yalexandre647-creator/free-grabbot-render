@@ -1426,7 +1426,7 @@ class Bot(BaseBot):
 
                 send_time = time.perf_counter() - cycle_start
 
-                await asyncio.sleep(max(0.1, duration - 1.5))
+                await asyncio.sleep(max(0.1, duration))
 
                 total_time = time.perf_counter() - cycle_start
 
