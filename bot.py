@@ -1202,20 +1202,24 @@ class Bot(BaseBot):
             await self._stop_emote(user.id)
             return
 
-        if not text.isdigit():
-            return
-
         names = sorted(EMOTE_DATA, key=str.casefold)
-        number = int(text)
 
-        if number < 1 or number > len(names):
-            await self._reply(
-                user.id,
-                f"Choose a number between 1 and {len(names)}."
-            )
-            return
+        if text.isdigit():
+            number = int(text)
 
-        emote_name = names[number - 1]
+            if number < 1 or number > len(names):
+                await self._reply(
+                    user.id,
+                    f"Choose a number between 1 and {len(names)}."
+                )
+                return
+
+            emote_name = names[number - 1]
+        else:
+            emote_name = text
+            if emote_name.startswith("(") and emote_name.endswith(")"):
+                emote_name = emote_name[1:-1].strip()
+
         emote = EMOTES_BY_NAME.get(_normalize(emote_name))
 
         if emote is None:
@@ -1416,7 +1420,7 @@ class Bot(BaseBot):
                 await self.highrise.send_emote(
                     emote_id, target_user_id=user_id
                 )
-                await asyncio.sleep(max(0.1, duration - 0.2))
+                await asyncio.sleep(max(0.8, duration - 0.8))
         except asyncio.CancelledError:
             raise
         except Exception:
