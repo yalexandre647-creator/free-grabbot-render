@@ -1416,31 +1416,49 @@ class Bot(BaseBot):
         self, user_id: str, emote_id: str, duration: float
     ) -> None:
         task = asyncio.current_task()
+        cycle = 0
+
         try:
             while True:
+                cycle += 1
                 cycle_start = time.perf_counter()
+
+                logger.info(
+                    "[EMOTE LOOP] ciclo=%s | ENVIANDO | player=%s | emote=%s",
+                    cycle, user_id, emote_id
+                )
+
+                send_start = time.perf_counter()
 
                 await self.highrise.send_emote(
                     emote_id, target_user_id=user_id
                 )
 
-                send_time = time.perf_counter() - cycle_start
+                send_time = time.perf_counter() - send_start
+
+                logger.info(
+                    "[EMOTE LOOP] ciclo=%s | RESPOSTA | %.2fs",
+                    cycle, send_time
+                )
+
+                sleep_start = time.perf_counter()
 
                 await asyncio.sleep(max(0.1, duration))
 
+                sleep_time = time.perf_counter() - sleep_start
                 total_time = time.perf_counter() - cycle_start
 
                 logger.info(
-                    "[EMOTE LOOP] player=%s | resposta=%.2fs | ciclo total=%.2fs",
-                    user_id,
-                    send_time,
-                    total_time,
+                    "[EMOTE LOOP] ciclo=%s | ESPERA=%.2fs | TOTAL=%.2fs",
+                    cycle, sleep_time, total_time
                 )
 
         except asyncio.CancelledError:
             raise
         except Exception:
-            logger.exception("Emote playback failed for player %s", user_id)
+            logger.exception(
+                "Emote playback failed for player %s", user_id
+            )
             await self.highrise.send_whisper(
                 user_id, "The emote failed. Please try again later."
             )
