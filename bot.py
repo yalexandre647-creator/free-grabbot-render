@@ -1407,7 +1407,8 @@ class Bot(BaseBot):
         if target.id != requester.id and not is_free:
             target = requester
 
-        self._cancel_emote_loop(target.id)
+        await self._cancel_emote_loop(target.id)
+
         self.active_emote_loops[target.id] = asyncio.create_task(
             self._emote_loop(target.id, emote_id, duration)
         )
@@ -1504,7 +1505,12 @@ class Bot(BaseBot):
             pass
         await self.highrise.send_emote("idle", target_user_id=user_id)
 
-    def _cancel_emote_loop(self, user_id: str) -> None:
+    async def _cancel_emote_loop(self, user_id: str) -> None:
         task = self.active_emote_loops.pop(user_id, None)
+
         if task is not None and not task.done():
             task.cancel()
+            try:
+                await task
+            except asyncio.CancelledError:
+                pass
