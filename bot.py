@@ -1425,7 +1425,7 @@ class Bot(BaseBot):
                 )
 
                 send_time = time.perf_counter() - cycle_start
-                wait_time = max(1.0, duration - 0.8)
+                await asyncio.sleep(duration)
 
                 logger.info(
                     "[EMOTE LOOP] player=%s | resposta=%.2fs | espera=%.2fs",
