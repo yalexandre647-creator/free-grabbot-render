@@ -1420,7 +1420,7 @@ class Bot(BaseBot):
                 await self.highrise.send_emote(
                     emote_id, target_user_id=user_id
                 )
-                await asyncio.sleep(max(0.8, duration - 0.8))
+                await asyncio.sleep(max(1.0, duration - 0.8))
         except asyncio.CancelledError:
             raise
         except Exception:
