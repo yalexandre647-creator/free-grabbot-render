@@ -1,0 +1,1412 @@
+[
+  {
+    "name": "zombie",
+    "id": "idle_zombie",
+    "duration": 28.8
+  },
+  {
+    "name": "relaxed",
+    "id": "idle_layingdown2",
+    "duration": 21.5
+  },
+  {
+    "name": "attentive",
+    "id": "idle_layingdown",
+    "duration": 24.6
+  },
+  {
+    "name": "sleepy",
+    "id": "idle-sleep",
+    "duration": 22.6
+  },
+  {
+    "name": "poutyface",
+    "id": "idle-sad",
+    "duration": 24.4
+  },
+  {
+    "name": "posh",
+    "id": "idle-posh",
+    "duration": 21.9
+  },
+  {
+    "name": "tiredloop",
+    "id": "idle-loop-tired",
+    "duration": 22
+  },
+  {
+    "name": "taploop",
+    "id": "idle-loop-tapdance",
+    "duration": 6.3
+  },
+  {
+    "name": "sit",
+    "id": "idle-loop-sitfloor",
+    "duration": 21.7
+  },
+  {
+    "name": "shyloop",
+    "id": "idle-loop-shy",
+    "duration": 16.5
+  },
+  {
+    "name": "bummed",
+    "id": "idle-loop-sad",
+    "duration": 6.1
+  },
+  {
+    "name": "chillin",
+    "id": "idle-loop-happy",
+    "duration": 18.8
+  },
+  {
+    "name": "annoyed",
+    "id": "idle-loop-annoyed",
+    "duration": 17.1
+  },
+  {
+    "name": "aerobics",
+    "id": "idle-loop-aerobics",
+    "duration": 8.5
+  },
+  {
+    "name": "ponder",
+    "id": "idle-lookup",
+    "duration": 22.3
+  },
+  {
+    "name": "heropose",
+    "id": "idle-hero",
+    "duration": 21.9
+  },
+  {
+    "name": "relaxing",
+    "id": "idle-floorsleeping2",
+    "duration": 17.3
+  },
+  {
+    "name": "cozynap",
+    "id": "idle-floorsleeping",
+    "duration": 13.9
+  },
+  {
+    "name": "feelthebeat",
+    "id": "idle-dance-headbobbing",
+    "duration": 25.4
+  },
+  {
+    "name": "irritated",
+    "id": "idle-angry",
+    "duration": 25.4
+  },
+  {
+    "name": "afk",
+    "id": "emote-afk-idle",
+    "duration": 10
+  },
+  {
+    "name": "fastsing",
+    "id": "emote-sicklycute-sing-fast",
+    "duration": 11
+  },
+  {
+    "name": "slowsing",
+    "id": "emote-sicklycute-sing-slow",
+    "duration": 10
+  },
+  {
+    "name": "yesemote",
+    "id": "emote-yes",
+    "duration": 1.9
+  },
+  {
+    "name": "ibelieveicanfly",
+    "id": "emote-wings",
+    "duration": 13.1
+  },
+  {
+    "name": "thewave",
+    "id": "emote-wave",
+    "duration": 2.5
+  },
+  {
+    "name": "think",
+    "id": "emote-think",
+    "duration": 3.7
+  },
+  {
+    "name": "theatrical",
+    "id": "emote-theatrical",
+    "duration": 8.6
+  },
+  {
+    "name": "tapdance",
+    "id": "emote-tapdance",
+    "duration": 11.1
+  },
+  {
+    "name": "superrun",
+    "id": "emote-superrun",
+    "duration": 6.3
+  },
+  {
+    "name": "superpunch",
+    "id": "emote-superpunch",
+    "duration": 3.8
+  },
+  {
+    "name": "sumofight",
+    "id": "emote-sumo",
+    "duration": 10.9
+  },
+  {
+    "name": "thumbsuck",
+    "id": "emote-suckthumb",
+    "duration": 4.2
+  },
+  {
+    "name": "splitsdrop",
+    "id": "emote-splitsdrop",
+    "duration": 4.5
+  },
+  {
+    "name": "snowballfight",
+    "id": "emote-snowball",
+    "duration": 4.6
+  },
+  {
+    "name": "snowangel",
+    "id": "emote-snowangel",
+    "duration": 5.5
+  },
+  {
+    "name": "handshake",
+    "id": "emote-secrethandshake",
+    "duration": 3.9
+  },
+  {
+    "name": "sad",
+    "id": "emote-sad",
+    "duration": 5.4
+  },
+  {
+    "name": "pull",
+    "id": "emote-ropepull",
+    "duration": 8.8
+  },
+  {
+    "name": "roll",
+    "id": "emote-roll",
+    "duration": 3.6
+  },
+  {
+    "name": "rofl",
+    "id": "emote-rofl",
+    "duration": 6.3
+  },
+  {
+    "name": "robot",
+    "id": "emote-robot",
+    "duration": 7.6
+  },
+  {
+    "name": "rainbow",
+    "id": "emote-rainbow",
+    "duration": 2.8
+  },
+  {
+    "name": "proposing",
+    "id": "emote-proposing",
+    "duration": 4.3
+  },
+  {
+    "name": "peekaboo",
+    "id": "emote-peekaboo",
+    "duration": 3.6
+  },
+  {
+    "name": "peace",
+    "id": "emote-peace",
+    "duration": 5.8
+  },
+  {
+    "name": "panic",
+    "id": "emote-panic",
+    "duration": 2.9
+  },
+  {
+    "name": "no",
+    "id": "emote-no",
+    "duration": 2.3
+  },
+  {
+    "name": "ninjarun",
+    "id": "emote-ninjarun",
+    "duration": 4.8
+  },
+  {
+    "name": "nightfever",
+    "id": "emote-nightfever",
+    "duration": 5.5
+  },
+  {
+    "name": "monsterfail",
+    "id": "emote-monster_fail",
+    "duration": 4.6
+  },
+  {
+    "name": "model",
+    "id": "emote-model",
+    "duration": 5.9
+  },
+  {
+    "name": "model strut",
+    "id": "emote-modelwalk",
+    "duration": 10.0
+  },
+  {
+    "name": "levelup",
+    "id": "emote-levelup",
+    "duration": 6.1
+  },
+  {
+    "name": "amused",
+    "id": "emote-laughing2",
+    "duration": 5.1
+  },
+  {
+    "name": "laugh",
+    "id": "emote-laughing",
+    "duration": 2.5
+  },
+  {
+    "name": "kiss",
+    "id": "emote-kiss",
+    "duration": 2.4
+  },
+  {
+    "name": "superkick",
+    "id": "emote-kicking",
+    "duration": 4.9
+  },
+  {
+    "name": "jump",
+    "id": "emote-jumpb",
+    "duration": 3.6
+  },
+  {
+    "name": "judochop",
+    "id": "emote-judochop",
+    "duration": 2.4
+  },
+  {
+    "name": "jetpack",
+    "id": "emote-jetpack",
+    "duration": 16.8
+  },
+  {
+    "name": "hugyourself",
+    "id": "emote-hugyourself",
+    "duration": 5
+  },
+  {
+    "name": "sweating",
+    "id": "emote-hot",
+    "duration": 4.4
+  },
+  {
+    "name": "hello",
+    "id": "emote-hello",
+    "duration": 2.5
+  },
+  {
+    "name": "harlemshake",
+    "id": "emote-harlemshake",
+    "duration": 13.6
+  },
+  {
+    "name": "happy",
+    "id": "emote-happy",
+    "duration": 3.5
+  },
+  {
+    "name": "handstand",
+    "id": "emote-handstand",
+    "duration": 4
+  },
+  {
+    "name": "greedyemote",
+    "id": "emote-greedy",
+    "duration": 4.2
+  },
+  {
+    "name": "moonwalk",
+    "id": "emote-gordonshuffle",
+    "duration": 8.1
+  },
+  {
+    "name": "ghostfloat",
+    "id": "emote-ghost-idle",
+    "duration": 19.6
+  },
+  {
+    "name": "gangnamstyle",
+    "id": "emote-gangnam",
+    "duration": 7.3
+  },
+  {
+    "name": "faint",
+    "id": "emote-fainting",
+    "duration": 18.4
+  },
+  {
+    "name": "clumsy",
+    "id": "emote-fail2",
+    "duration": 6.5
+  },
+  {
+    "name": "fall",
+    "id": "emote-fail1",
+    "duration": 5.6
+  },
+  {
+    "name": "facepalm",
+    "id": "emote-exasperatedb",
+    "duration": 2.7
+  },
+  {
+    "name": "exasperated",
+    "id": "emote-exasperated",
+    "duration": 2.4
+  },
+  {
+    "name": "elbowbump",
+    "id": "emote-elbowbump",
+    "duration": 3.8
+  },
+  {
+    "name": "disco",
+    "id": "emote-disco",
+    "duration": 5.4
+  },
+  {
+    "name": "blastoff",
+    "id": "emote-disappear",
+    "duration": 6.2
+  },
+  {
+    "name": "faintdrop",
+    "id": "emote-deathdrop",
+    "duration": 3.8
+  },
+  {
+    "name": "collapse",
+    "id": "emote-death2",
+    "duration": 4.9
+  },
+  {
+    "name": "revival",
+    "id": "emote-death",
+    "duration": 6.6
+  },
+  {
+    "name": "dab",
+    "id": "emote-dab",
+    "duration": 2.7
+  },
+  {
+    "name": "curtsy",
+    "id": "emote-curtsy",
+    "duration": 2.2
+  },
+  {
+    "name": "confusion",
+    "id": "emote-confused",
+    "duration": 8.1
+  },
+  {
+    "name": "cold",
+    "id": "emote-cold",
+    "duration": 3.7
+  },
+  {
+    "name": "charging",
+    "id": "emote-charging",
+    "duration": 7.6
+  },
+  {
+    "name": "bunnyhop",
+    "id": "emote-bunnyhop",
+    "duration": 12.4
+  },
+  {
+    "name": "bow",
+    "id": "emote-bow",
+    "duration": 2.8
+  },
+  {
+    "name": "boo",
+    "id": "emote-boo",
+    "duration": 4.5
+  },
+  {
+    "name": "homerun",
+    "id": "emote-baseball",
+    "duration": 7.3
+  },
+  {
+    "name": "fallingapart",
+    "id": "emote-apart",
+    "duration": 4.8
+  },
+  {
+    "name": "thumbsup",
+    "id": "emoji-thumbsup",
+    "duration": 2.3
+  },
+  {
+    "name": "point",
+    "id": "emoji-there",
+    "duration": 2.1
+  },
+  {
+    "name": "sneeze",
+    "id": "emoji-sneeze",
+    "duration": 3
+  },
+  {
+    "name": "smirk",
+    "id": "emoji-smirking",
+    "duration": 4.8
+  },
+  {
+    "name": "sick",
+    "id": "emoji-sick",
+    "duration": 5.1
+  },
+  {
+    "name": "gasp",
+    "id": "emoji-scared",
+    "duration": 3
+  },
+  {
+    "name": "punch",
+    "id": "emoji-punch",
+    "duration": 1.8
+  },
+  {
+    "name": "pray",
+    "id": "emoji-pray",
+    "duration": 4.5
+  },
+  {
+    "name": "stinky",
+    "id": "emoji-poop",
+    "duration": 4.8
+  },
+  {
+    "name": "naughty",
+    "id": "emoji-naughty",
+    "duration": 4.3
+  },
+  {
+    "name": "mindblown",
+    "id": "emoji-mind-blown",
+    "duration": 2.4
+  },
+  {
+    "name": "lying",
+    "id": "emoji-lying",
+    "duration": 6.3
+  },
+  {
+    "name": "levitate",
+    "id": "emoji-halo",
+    "duration": 5.8
+  },
+  {
+    "name": "fireballlunge",
+    "id": "emoji-hadoken",
+    "duration": 2.7
+  },
+  {
+    "name": "giveup",
+    "id": "emoji-give-up",
+    "duration": 5.4
+  },
+  {
+    "name": "tummyache",
+    "id": "emoji-gagging",
+    "duration": 5.7
+  },
+  {
+    "name": "stunned",
+    "id": "emoji-dizzy",
+    "duration": 4.1
+  },
+  {
+    "name": "sob",
+    "id": "emoji-crying",
+    "duration": 3.7
+  },
+  {
+    "name": "clap",
+    "id": "emoji-clapping",
+    "duration": 2.2
+  },
+  {
+    "name": "raisetheroof",
+    "id": "emoji-celebrate",
+    "duration": 3
+  },
+  {
+    "name": "arrogance",
+    "id": "emoji-arrogance",
+    "duration": 6.9
+  },
+  {
+    "name": "angry",
+    "id": "emoji-angry",
+    "duration": 6.4
+  },
+  {
+    "name": "voguehands",
+    "id": "dance-voguehands",
+    "duration": 9.2
+  },
+  {
+    "name": "savagedance",
+    "id": "dance-tiktok8",
+    "duration": 10.2
+  },
+  {
+    "name": "dontstartnow",
+    "id": "dance-tiktok2",
+    "duration": 10
+  },
+  {
+    "name": "smoothwalk",
+    "id": "dance-smoothwalk",
+    "duration": 6.7
+  },
+  {
+    "name": "ringonit",
+    "id": "dance-singleladies",
+    "duration": 21.2
+  },
+  {
+    "name": "letsgoshopping",
+    "id": "dance-shoppingcart",
+    "duration": 3.7
+  },
+  {
+    "name": "russian",
+    "id": "dance-russian",
+    "duration": 9.6
+  },
+  {
+    "name": "pennywise",
+    "id": "dance-pennywise",
+    "duration": 0.7
+  },
+  {
+    "name": "orangejuicedance",
+    "id": "dance-orangejustice",
+    "duration": 6.5
+  },
+  {
+    "name": "rockout",
+    "id": "dance-metal",
+    "duration": 15.1
+  },
+  {
+    "name": "macarena",
+    "id": "dance-macarena",
+    "duration": 11.7
+  },
+  {
+    "name": "handsintheair",
+    "id": "dance-handsup",
+    "duration": 22.3
+  },
+  {
+    "name": "duckwalk",
+    "id": "dance-duckwalk",
+    "duration": 11.7
+  },
+  {
+    "name": "kpopdance",
+    "id": "dance-blackpink",
+    "duration": 6.4
+  },
+  {
+    "name": "pushups",
+    "id": "dance-aerobics",
+    "duration": 8.8
+  },
+  {
+    "name": "hyped",
+    "id": "emote-hyped",
+    "duration": 7
+  },
+  {
+    "name": "jinglebell",
+    "id": "dance-jinglebell",
+    "duration": 10.6
+  },
+  {
+    "name": "nervous",
+    "id": "idle-nervous",
+    "duration": 22.6
+  },
+  {
+    "name": "toilet",
+    "id": "idle-toilet",
+    "duration": 31.9
+  },
+  {
+    "name": "attention",
+    "id": "emote-attention",
+    "duration": 4.4
+  },
+  {
+    "name": "astronaut",
+    "id": "emote-astronaut",
+    "duration": 14.4
+  },
+  {
+    "name": "dancezombie",
+    "id": "dance-zombie",
+    "duration": 12.9
+  },
+  {
+    "name": "ghost",
+    "id": "emoji-ghost",
+    "duration": 3.5
+  },
+  {
+    "name": "hearteyes",
+    "id": "emote-hearteyes",
+    "duration": 4
+  },
+  {
+    "name": "swordfight",
+    "id": "emote-swordfight",
+    "duration": 5.3
+  },
+  {
+    "name": "timejump",
+    "id": "emote-timejump",
+    "duration": 3.5
+  },
+  {
+    "name": "snake",
+    "id": "emote-snake",
+    "duration": 4.7
+  },
+  {
+    "name": "heartfingers",
+    "id": "emote-heartfingers",
+    "duration": 4
+  },
+  {
+    "name": "heartshape",
+    "id": "emote-heartshape",
+    "duration": 6.2
+  },
+  {
+    "name": "hug",
+    "id": "emote-hug",
+    "duration": 3.5
+  },
+  {
+    "name": "eyeroll",
+    "id": "emoji-eyeroll",
+    "duration": 3
+  },
+  {
+    "name": "embarrassed",
+    "id": "emote-embarrassed",
+    "duration": 7.4
+  },
+  {
+    "name": "float",
+    "id": "emote-float",
+    "duration": 8.1
+  },
+  {
+    "name": "telekinesis",
+    "id": "emote-telekinesis",
+    "duration": 9.6
+  },
+  {
+    "name": "sexydance",
+    "id": "dance-sexy",
+    "duration": 12.3
+  },
+  {
+    "name": "puppet",
+    "id": "emote-puppet",
+    "duration": 16.3
+  },
+  {
+    "name": "fighteridle",
+    "id": "idle-fighter",
+    "duration": 17.2
+  },
+  {
+    "name": "penguindance",
+    "id": "dance-pinguin",
+    "duration": 10.8
+  },
+  {
+    "name": "creepypuppet",
+    "id": "dance-creepypuppet",
+    "duration": 5.9
+  },
+  {
+    "name": "sleigh",
+    "id": "emote-sleigh",
+    "duration": 11.1
+  },
+  {
+    "name": "maniac",
+    "id": "emote-maniac",
+    "duration": 4.5
+  },
+  {
+    "name": "energyball",
+    "id": "emote-energyball",
+    "duration": 7.2
+  },
+  {
+    "name": "singing",
+    "id": "idle_singing",
+    "duration": 9.8
+  },
+  {
+    "name": "frog",
+    "id": "emote-frog",
+    "duration": 14.1
+  },
+  {
+    "name": "cute",
+    "id": "emote-cute",
+    "duration": 3.3
+  },
+  {
+    "name": "tiktokdance9",
+    "id": "dance-tiktok9",
+    "duration": 11.5
+  },
+  {
+    "name": "weirddance",
+    "id": "dance-weird",
+    "duration": 21.1
+  },
+  {
+    "name": "tiktokdance10",
+    "id": "dance-tiktok10",
+    "duration": 7.5
+  },
+  {
+    "name": "pose7",
+    "id": "emote-pose7",
+    "duration": 4
+  },
+  {
+    "name": "pose8",
+    "id": "emote-pose8",
+    "duration": 4.8
+  },
+  {
+    "name": "casualdance",
+    "id": "idle-dance-casual",
+    "duration": 8.8
+  },
+  {
+    "name": "pose1",
+    "id": "emote-pose1",
+    "duration": 2.3
+  },
+  {
+    "name": "pose3",
+    "id": "emote-pose3",
+    "duration": 4.5
+  },
+  {
+    "name": "pose5",
+    "id": "emote-pose5",
+    "duration": 4.2
+  },
+  {
+    "name": "cutey",
+    "id": "emote-cutey",
+    "duration": 2.7
+  },
+  {
+    "name": "punkguitar",
+    "id": "emote-punkguitar",
+    "duration": 8.7
+  },
+  {
+    "name": "zombierun",
+    "id": "emote-zombierun",
+    "duration": 8.7
+  },
+  {
+    "name": "fashionista",
+    "id": "emote-fashionista",
+    "duration": 5.1
+  },
+  {
+    "name": "gravity",
+    "id": "emote-gravity",
+    "duration": 8.5
+  },
+  {
+    "name": "icecreamdance",
+    "id": "dance-icecream",
+    "duration": 6.3
+  },
+  {
+    "name": "wrongdance",
+    "id": "dance-wrong",
+    "duration": 11.9
+  },
+  {
+    "name": "uwu",
+    "id": "idle-uwu",
+    "duration": 24.8
+  },
+  {
+    "name": "tiktokdance4",
+    "id": "idle-dance-tiktok4",
+    "duration": 15.1
+  },
+  {
+    "name": "advancedshy",
+    "id": "emote-shy2",
+    "duration": 4.8
+  },
+  {
+    "name": "anime_dance",
+    "id": "dance-anime",
+    "duration": 7.8
+  },
+  {
+    "name": "kawaii",
+    "id": "dance-kawai",
+    "duration": 9.7
+  },
+  {
+    "name": "scritchy",
+    "id": "idle-wild",
+    "duration": 26.6
+  },
+  {
+    "name": "iceskating",
+    "id": "emote-iceskating",
+    "duration": 7
+  },
+  {
+    "name": "surprisebig",
+    "id": "emote-pose6",
+    "duration": 5
+  },
+  {
+    "name": "celebrationstep",
+    "id": "emote-celebrationstep",
+    "duration": 3
+  },
+  {
+    "name": "creepycute",
+    "id": "emote-creepycute",
+    "duration": 7.3
+  },
+  {
+    "name": "frustrated",
+    "id": "emote-frustrated",
+    "duration": 5.6
+  },
+  {
+    "name": "pose10",
+    "id": "emote-pose10",
+    "duration": 3.5
+  },
+  {
+    "name": "sitrelaxed",
+    "id": "sit-relaxed",
+    "duration": 29.6
+  },
+  {
+    "name": "laidback",
+    "id": "sit-open",
+    "duration": 26
+  },
+  {
+    "name": "stargaze",
+    "id": "emote-stargaze",
+    "duration": 1.1
+  },
+  {
+    "name": "slap",
+    "id": "emote-slap",
+    "duration": 2.7
+  },
+  {
+    "name": "boxer",
+    "id": "emote-boxer",
+    "duration": 6.6
+  },
+  {
+    "name": "headblowup",
+    "id": "emote-headblowup",
+    "duration": 11.3
+  },
+  {
+    "name": "tiktok7",
+    "id": "idle-dance-tiktok7",
+    "duration": 13
+  },
+  {
+    "name": "shrink",
+    "id": "emote-shrink",
+    "duration": 8.7
+  },
+  {
+    "name": "ditzypose",
+    "id": "emote-pose9",
+    "duration": 4
+  },
+  {
+    "name": "teleporting",
+    "id": "emote-teleporting",
+    "duration": 11.5
+  },
+  {
+    "name": "touch",
+    "id": "dance-touch",
+    "duration": 11.3
+  },
+  {
+    "name": "airguitar",
+    "id": "idle-guitar",
+    "duration": 13.5
+  },
+  {
+    "name": "thisisforyou",
+    "id": "emote-gift",
+    "duration": 4.5
+  },
+  {
+    "name": "pushit",
+    "id": "dance-employee",
+    "duration": 6.5
+  },
+  {
+    "name": "sweetsmooch",
+    "id": "emote-kissing",
+    "duration": 5
+  },
+  {
+    "name": "tiktok11",
+    "id": "dance-tiktok11",
+    "duration": 9.2
+  },
+  {
+    "name": "cutesalute",
+    "id": "emote-cutesalute",
+    "duration": 2.4
+  },
+  {
+    "name": "salut",
+    "id": "emote-salute",
+    "duration": 3
+  },
+  {
+    "name": "tough",
+    "id": "idle_tough",
+    "duration": 26.7
+  },
+  {
+    "name": "fail3",
+    "id": "emote-fail3",
+    "duration": 6.7
+  },
+  {
+    "name": "theatricaltest",
+    "id": "emote-theatrical-test",
+    "duration": 10.855672
+  },
+  {
+    "name": "runvertical",
+    "id": "run-vertical",
+    "duration": 1
+  },
+  {
+    "name": "disappointed",
+    "id": "emote-receive-disappointed",
+    "duration": 5.3
+  },
+  {
+    "name": "walkvertical",
+    "id": "walk-vertical",
+    "duration": 1
+  },
+  {
+    "name": "confused2",
+    "id": "emote-confused2",
+    "duration": 7.1
+  },
+  {
+    "name": "mine",
+    "id": "mining-mine",
+    "duration": 3
+  },
+  {
+    "name": "miningsuccess",
+    "id": "mining-success",
+    "duration": 2.5
+  },
+  {
+    "name": "miningfail",
+    "id": "mining-fail",
+    "duration": 2.8
+  },
+  {
+    "name": "fishingpull",
+    "id": "fishing-pull",
+    "duration": 1
+  },
+  {
+    "name": "fishing",
+    "id": "fishing-idle",
+    "duration": 16
+  },
+  {
+    "name": "fishingcast",
+    "id": "fishing-cast",
+    "duration": 1.5
+  },
+  {
+    "name": "catch",
+    "id": "fishing-pull-small",
+    "duration": 1
+  },
+  {
+    "name": "hipshake",
+    "id": "dance-hipshake",
+    "duration": 12
+  },
+  {
+    "name": "fruity",
+    "id": "dance-fruity",
+    "duration": 17.6
+  },
+  {
+    "name": "cheer",
+    "id": "dance-cheerleader",
+    "duration": 11.5
+  },
+  {
+    "name": "magnetic",
+    "id": "dance-tiktok14",
+    "duration": 10.5
+  },
+  {
+    "name": "fairytwirl",
+    "id": "emote-looping",
+    "duration": 8.6
+  },
+  {
+    "name": "fairyfloat",
+    "id": "idle-floating",
+    "duration": 26.1
+  },
+  {
+    "name": "karma",
+    "id": "dance-wild",
+    "duration": 20
+  },
+  {
+    "name": "moonlithowl",
+    "id": "emote-howl",
+    "duration": 10
+  },
+  {
+    "name": "howl",
+    "id": "idle-howl",
+    "duration": 10
+  },
+  {
+    "name": "trampoline",
+    "id": "emote-trampoline",
+    "duration": 15
+  },
+  {
+    "name": "launch",
+    "id": "emote-launch",
+    "duration": 8.4
+  },
+  {
+    "name": "stargazing",
+    "id": "emote-stargazer",
+    "duration": 6.5
+  },
+  {
+    "name": "hotcocoa",
+    "id": "emote-holding-hot-cocoa",
+    "duration": 3.87
+  },
+  {
+    "name": "mittens",
+    "id": "emote-mittens",
+    "duration": 3.17
+  },
+  {
+    "name": "groundsit",
+    "id": "emote-pose-sit",
+    "duration": 6
+  },
+  {
+    "name": "coolstand",
+    "id": "emote-pose-stand1",
+    "duration": 4
+  },
+  {
+    "name": "gothpose1",
+    "id": "emote-pose-goth1",
+    "duration": 10
+  },
+  {
+    "name": "gothpose2",
+    "id": "emote-pose-goth2",
+    "duration": 10
+  },
+  {
+    "name": "gothpose3",
+    "id": "emote-pose-goth3",
+    "duration": 10
+  },
+  {
+    "name": "bloompose1",
+    "id": "emote-bloomify-pose1",
+    "duration": 6.5
+  },
+  {
+    "name": "bloompose2",
+    "id": "emote-bloomify-pose2",
+    "duration": 7.5
+  },
+  {
+    "name": "bloompose3",
+    "id": "emote-bloomify-pose3",
+    "duration": 4
+  },
+  {
+    "name": "sugarpose1",
+    "id": "emote-sugarbite-pose1",
+    "duration": 10.5
+  },
+  {
+    "name": "sugarpose2",
+    "id": "emote-sugarbite-pose2",
+    "duration": 10.6
+  },
+  {
+    "name": "sugarpose3",
+    "id": "emote-sugarbite-pose3",
+    "duration": 10.5
+  },
+  {
+    "name": "punkpose1",
+    "id": "emote-punkandlaces-pose1",
+    "duration": 3.5
+  },
+  {
+    "name": "punkpose2",
+    "id": "emote-punkandlaces-pose2",
+    "duration": 3.5
+  },
+  {
+    "name": "punkpose3",
+    "id": "emote-punkandlaces-pose3",
+    "duration": 3.5
+  },
+  {
+    "name": "back off",
+    "id": "emote-offdutyangels-backoff",
+    "duration": 5.8
+  },
+  {
+    "name": "come here",
+    "id": "emote-offdutyangels-comehere",
+    "duration": 5.8
+  },
+  {
+    "name": "kawaiipose",
+    "id": "emote-kawaiipose",
+    "duration": 7.0
+  },
+  {
+    "name": "celebrateright",
+    "id": "emote-collab-celebrate-right",
+    "duration": 15
+  },
+  {
+    "name": "shy",
+    "id": "emote-shy",
+    "duration": 4.5
+  },
+  {
+    "name": "tired",
+    "id": "emote-tired",
+    "duration": 4.4
+  },
+  {
+    "name": "smooch",
+    "id": "emote-kissing-bound",
+    "duration": 5.8
+  },
+  {
+    "name": "party",
+    "id": "emote-celebrate",
+    "duration": 3.9
+  },
+  {
+    "name": "coolguy",
+    "id": "emote-coolguy",
+    "duration": 4
+  },
+  {
+    "name": "riflethrow",
+    "id": "emote-rifle-throw",
+    "duration": 6.6
+  },
+  {
+    "name": "swingsneakidle",
+    "id": "emote-swing-sneak-Idle",
+    "duration": 2.5
+  },
+  {
+    "name": "swingnet3",
+    "id": "emote-swing-net-3",
+    "duration": 2
+  },
+  {
+    "name": "swingcelebrate",
+    "id": "emote-swing-celebrate",
+    "duration": 1.6
+  },
+  {
+    "name": "swingnet2",
+    "id": "emote-swing-net-2",
+    "duration": 2.5
+  },
+  {
+    "name": "swingnet",
+    "id": "emote-swing-net",
+    "duration": 2.6
+  },
+  {
+    "name": "idlesleep",
+    "id": "sit-idle-sleep",
+    "duration": 17.3
+  },
+  {
+    "name": "yoga",
+    "id": "emote-yoga-treePose",
+    "duration": 5
+  },
+  {
+    "name": "yogawarrior",
+    "id": "emote-yoga-warrior2",
+    "duration": 5
+  },
+  {
+    "name": "yogawarrior3",
+    "id": "emote-yoga-warrior3",
+    "duration": 5.5
+  },
+  {
+    "name": "stand2",
+    "id": "emote-pose-stand2",
+    "duration": 5
+  },
+  {
+    "name": "stormmood",
+    "id": "emote-rainstruck-fail",
+    "duration": 6.5
+  },
+  {
+    "name": "stormgroove",
+    "id": "emote-rainstruck-success",
+    "duration": 5.5
+  },
+  {
+    "name": "zen",
+    "id": "emote-meditate-idle",
+    "duration": 15.0
+  },
+  {
+    "name": "sixseven",
+    "id": "emote-sixseven",
+    "duration": 4.7
+  },
+  {
+    "name": "scubadance",
+    "id": "emote-scuba-dance",
+    "duration": 8.5
+  },
+  {
+    "name": "spiling tea right",
+    "id": "emote-collab-celebrate-right",
+    "duration": 15
+  },
+  {
+    "name": "shyidle",
+    "id": "idle-loop-shy",
+    "duration": 16.5
+  },
+  {
+    "name": "emote-wink-star",
+    "id": "emote-wink-star",
+    "duration": 7
+  },
+  {
+    "name": "head in clouds",
+    "id": "emote-cloud-idle",
+    "duration": 15
+  },
+  {
+    "name": "pumpkindance",
+    "id": "emote-solo-pumpkindance-left",
+    "duration": 8
+  },
+  {
+    "name": "pumpkindancetogether",
+    "id": "emote-collab-pumpkindance-left",
+    "duration": 8
+  },
+  {
+    "name": "scaredtodeath",
+    "id": "emote-jumpscared1",
+    "duration": 8
+  },
+  {
+    "name": "boogotyou",
+    "id": "emote-jumpscared2",
+    "duration": 7
+  },
+  {
+    "name": "theexorcism",
+    "id": "emote-jumpscared3",
+    "duration": 3
+  },
+  {
+    "name": "summoning",
+    "id": "emote-summoning",
+    "duration": 7
+  }
+]
