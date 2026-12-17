@@ -366,3 +366,43 @@ LEGACY_ONE_SHOT_EMOTES: dict[str, str] = {
 
 LEGACY_EMOTE_IDS = {**LEGACY_LOOP_EMOTES, **LEGACY_ONE_SHOT_EMOTES}
 
+
+def _update_emotes_from_json() -> None:
+    import json
+    from pathlib import Path
+
+    emotes_file = Path(__file__).with_name("emotes.json")
+
+    with emotes_file.open("r", encoding="utf-8") as file:
+        catalog = json.load(file)
+
+    if not isinstance(catalog, list):
+        raise ValueError("emotes.json precisa conter uma lista de emotes.")
+
+    updated = dict(EMOTE_DATA)
+
+    old_by_id = {
+        emote_id: (name, is_free)
+        for name, (emote_id, duration, is_free) in EMOTE_DATA.items()
+    }
+
+    for item in catalog:
+        emote_id = str(item["id"])
+        duration = float(item["duration"])
+        source_name = str(item["name"])
+
+        if emote_id in old_by_id:
+            display_name, is_free = old_by_id[emote_id]
+        else:
+            display_name = source_name.replace("_", " ").replace("-", " ").title()
+            is_free = False
+
+        if display_name in updated and updated[display_name][0] != emote_id:
+            display_name = f"{display_name} (Novo)"
+
+        updated[display_name] = (emote_id, duration, is_free)
+
+    EMOTE_DATA.update(updated)
+
+
+_update_emotes_from_json()
