@@ -1417,42 +1417,20 @@ class Bot(BaseBot):
         self, user_id: str, emote_id: str, duration: float
     ) -> None:
         task = asyncio.current_task()
-        cycle = 0
+        loop = asyncio.get_running_loop()
 
         try:
             while True:
-                cycle += 1
-                cycle_start = time.perf_counter()
-
-                logger.info(
-                    "[EMOTE LOOP] ciclo=%s | ENVIANDO | player=%s | emote=%s",
-                    cycle, user_id, emote_id
-                )
-
-                send_start = time.perf_counter()
+                cycle_start = loop.time()
 
                 await self.highrise.send_emote(
                     emote_id, target_user_id=user_id
                 )
 
-                send_time = time.perf_counter() - send_start
+                elapsed = loop.time() - cycle_start
+                remaining = max(0.1, duration - elapsed)
 
-                logger.info(
-                    "[EMOTE LOOP] ciclo=%s | RESPOSTA | %.2fs",
-                    cycle, send_time
-                )
-
-                sleep_start = time.perf_counter()
-
-                await asyncio.sleep(max(0.1, duration))
-
-                sleep_time = time.perf_counter() - sleep_start
-                total_time = time.perf_counter() - cycle_start
-
-                logger.info(
-                    "[EMOTE LOOP] ciclo=%s | ESPERA=%.2fs | TOTAL=%.2fs",
-                    cycle, sleep_time, total_time
-                )
+                await asyncio.sleep(remaining)
 
         except asyncio.CancelledError:
             raise
