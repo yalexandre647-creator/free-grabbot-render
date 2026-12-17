@@ -6,6 +6,7 @@ import os
 import random
 import re
 import shlex
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -1417,10 +1418,32 @@ class Bot(BaseBot):
         task = asyncio.current_task()
         try:
             while True:
+                cycle_start = time.perf_counter()
+
                 await self.highrise.send_emote(
                     emote_id, target_user_id=user_id
                 )
-                await asyncio.sleep(max(1.0, duration - 0.8))
+
+                send_time = time.perf_counter() - cycle_start
+                wait_time = max(1.0, duration - 0.8)
+
+                logger.info(
+                    "[EMOTE LOOP] player=%s | resposta=%.2fs | espera=%.2fs",
+                    user_id,
+                    send_time,
+                    wait_time,
+                )
+
+                await asyncio.sleep(wait_time)
+
+                total_time = time.perf_counter() - cycle_start
+
+                logger.info(
+                    "[EMOTE LOOP] player=%s | ciclo total=%.2fs",
+                    user_id,
+                    total_time,
+                )
+
         except asyncio.CancelledError:
             raise
         except Exception:
