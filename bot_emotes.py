@@ -74,7 +74,7 @@ EMOTE_DATA: dict[str, tuple[str, float, bool]] = {
     "Greedy": ("emote-greedy", 4.64, True),
     "Graceful": ("emote-graceful", 3.75, False),
     "Moonwalk": ("emote-gordonshuffle", 8.05, False),
-    "Ghost Float": ("emote-ghost-idle", 19.6, False),
+    "Ghost Float": ("emote-ghost-idle", 19.57, False),
     "Gangnam Style": ("emote-gangnam", 7.28, False),
     "Frolic": ("emote-frollicking", 3.70, False),
     "Faint": ("emote-fainting", 18.42, False),
